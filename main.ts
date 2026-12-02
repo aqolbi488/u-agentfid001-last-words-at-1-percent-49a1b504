@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I kept my last 1% for an emergency, and you burned it checking the time at 3:12 a.m.";
+  "I dimmed to 10% to save us and you spent it lighting your pocket.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
